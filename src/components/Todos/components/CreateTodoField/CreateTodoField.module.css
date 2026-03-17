@@ -1,0 +1,45 @@
+.createTodoField {
+    width: 80%;
+    padding: 15px 15px;
+    display: flex;
+    justify-content: space-between;
+    background: #333333;
+    border-radius: 30px;
+    margin-bottom: 15px;
+}
+
+.fieldAddition {
+    background-color: #333333;
+    width: 100%;
+    border: none;
+    outline: none;
+    color: #ffffff;
+}
+
+.addButton {
+    display: flex;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    background-color: rgb(216, 112, 147);
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.addButton:hover {
+    background-color: rgb(255, 131, 173);
+}
+
+.addButton svg{
+    width: 30px;
+    height: auto;
+    color: #ffffff;
+}
+
+.addButton:active,
+.addButton:active svg{
+    background-color: rgb(252, 87, 109);
+    color: #000000;
+    border-radius: 5px;
+}

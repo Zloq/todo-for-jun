@@ -1,0 +1,32 @@
+.todo {
+    width: 80%;
+    padding: 15px 15px;
+    display: flex;
+    justify-content: space-between;
+    background: #333333;
+    border-radius: 30px;
+    margin-bottom: 15px;
+}
+
+.buttonTodo {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    cursor: pointer;
+    background-color: #333333;
+    border: 0;
+}
+
+.text {
+    color: azure;
+    font-size: 18px;
+}
+
+.textActiv {
+    text-decoration: line-through;
+}
+
+.buttonRemove {
+    background-color: #333333;
+    border: 0;
+}

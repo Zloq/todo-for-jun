@@ -1,0 +1,15 @@
+.check {
+    width: 20px;
+    height: 20px;
+    border: 2px solid palevioletred;
+    border-radius: 8px;
+}
+
+.checkActiv {
+    background-color: palevioletred;
+}
+
+.icon {
+    display: flex;
+    color: azure;
+}

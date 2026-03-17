@@ -1,0 +1,26 @@
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.filterButton {
+    padding: 8px 16px;
+    border: 2px solid #e5e7eb;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.filterButton:hover {
+    border-color: palevioletred;
+}
+
+.filterButton.active {
+    background-color: palevioletred;
+    color: white;
+    border-color: palevioletred;
+}

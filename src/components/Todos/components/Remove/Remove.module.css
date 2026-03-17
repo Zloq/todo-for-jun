@@ -1,0 +1,12 @@
+.icon {
+    color: rgb(130, 130, 130);
+    cursor: pointer;
+}
+
+.icon:hover {
+    color: rgb(216, 112, 147);
+}
+
+.icon:active {
+    color: rgb(255, 255, 255);
+}

@@ -1,0 +1,26 @@
+.progressContainer {
+    margin-bottom: 24px;
+}
+
+.progressInfo {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #6b7280;
+    gap: 3px;
+}
+
+.progressBar {
+    height: 8px;
+    background-color: #e5e7eb;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progressFill {
+    height: 100%;
+    background-color: palevioletred;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
